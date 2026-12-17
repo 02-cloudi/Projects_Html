@@ -22,6 +22,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Inline and Block Elements
 
 <br>
+<hr>
+<br>
 
 <img src="./online.png" align="absmiddle" width="30" alt="Webpage icon" />&nbsp;<big>Live Webpage View :</big>
 
