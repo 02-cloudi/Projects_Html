@@ -2,7 +2,7 @@
 <img src="./header1.svg" width="100%" alt="Banner">
 
 
-<img src="./Tech-icon.svg" align="absmiddle" width="35" alt="Tech icon" />&nbsp;###Technology used : 
+<img src="./Tech-icon.svg" align="absmiddle" width="35" alt="Tech icon" />&nbsp;<h3>Technology used :</h3>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp;html
 
