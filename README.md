@@ -22,4 +22,4 @@
 
 <img src="./online.png" align="absmiddle" width="24" alt="Webpage icon" />&nbsp;Live Webpage View :
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; #Hotel Feedback Form > Click https://02-cloudi.github.io/Projects_Html/html_Hotelfeedbackform.html to view live webpage.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./tick.svg" align="absmiddle" width="15" alt="tick icon" />&nbsp; Hotel Feedback Form > Click https://02-cloudi.github.io/Projects_Html/html_Hotelfeedbackform.html to view live webpage.
