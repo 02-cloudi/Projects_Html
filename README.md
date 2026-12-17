@@ -6,6 +6,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp;html
 
+
 <img src="./Learning-icon.svg" align="absmiddle" width="24" alt="Tech icon" />&nbsp;What did I Learn :
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Html Syntax
