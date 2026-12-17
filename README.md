@@ -1,7 +1,8 @@
 
 <img src="./header1.svg" width="100%" alt="Banner">
 
-<br>
+
+
 <img src="./Tech-icon.svg" align="absmiddle" width="30" alt="Tech icon" />&nbsp;<big>Technology used :</big>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp;html
