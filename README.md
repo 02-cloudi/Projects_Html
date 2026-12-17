@@ -9,7 +9,6 @@
 
 <hr>
 <br>
-
 <img src="./Learning-icon.svg" align="absmiddle" width="30" alt="Tech icon" />&nbsp;<big>What did I Learn :</big>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Html Syntax
