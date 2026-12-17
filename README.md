@@ -1,6 +1,5 @@
 
 <img src="./header1.svg" width="100%" alt="Banner">
-<h1><ins>Overview</ins></h1> 
 
 
 <img src="./Tech-icon.svg" align="absmiddle" width="24" alt="Tech icon" />&nbsp;Technology used : 
