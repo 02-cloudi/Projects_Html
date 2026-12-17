@@ -6,7 +6,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp;html
 
-
+<br>
 
 <img src="./Learning-icon.svg" align="absmiddle" width="24" alt="Tech icon" />&nbsp;What did I Learn :
 
@@ -18,7 +18,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Inline and Block Elements
 
-
+<br>
 
 <img src="./online.png" align="absmiddle" width="24" alt="Webpage icon" />&nbsp;Live Webpage View :
 
