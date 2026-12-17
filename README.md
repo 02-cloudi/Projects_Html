@@ -2,13 +2,13 @@
 <img src="./header1.svg" width="100%" alt="Banner">
 
 
-<img src="./Tech-icon.svg" align="absmiddle" width="35" alt="Tech icon" />&nbsp;<big><big>Technology used :</big></big>
+<img src="./Tech-icon.svg" align="absmiddle" width="30" alt="Tech icon" />&nbsp;<big>Technology used :</big>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp;html
 
 <br>
 
-<img src="./Learning-icon.svg" align="absmiddle" width="35" alt="Tech icon" />&nbsp;###What did I Learn :
+<img src="./Learning-icon.svg" align="absmiddle" width="30" alt="Tech icon" />&nbsp;<big>What did I Learn :</big>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Html Syntax
 
@@ -20,6 +20,6 @@
 
 <br>
 
-<img src="./online.png" align="absmiddle" width="35" alt="Webpage icon" />&nbsp;Live Webpage View :
+<img src="./online.png" align="absmiddle" width="30" alt="Webpage icon" />&nbsp;<big>Live Webpage View :</big>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./tick.svg" align="absmiddle" width="15" alt="tick icon" />&nbsp; Hotel Feedback Form (Live Webpage View) ---- <img src="./click.svg" align="absmiddle" width="15" alt="click icon" />&nbsp;https://02-cloudi.github.io/Projects_Html/html_Hotelfeedbackform.html ----
