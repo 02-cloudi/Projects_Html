@@ -2,11 +2,11 @@
 <img src="./header1.svg" width="100%" alt="Banner">
 
 <p align="center">
-  <img src="./top.png" width="70" height="50" alt="cloud icon">
-  <img src="./top.png" width="70" height="50" alt="cloud icon">
-  <img src="./top.png" width="70" height="50" alt="cloud icon">
-  <img src="./top.png" width="70" height="50" alt="cloud icon">
-  <img src="./top.png" width="70" height="50" alt="cloud icon">
+  <img src="./top.png" width="65" height="60" alt="cloud icon">
+  <img src="./top.png" width="65" height="60" alt="cloud icon">
+  <img src="./top.png" width="65" height="60" alt="cloud icon">
+  <img src="./top.png" width="65" height="60" alt="cloud icon">
+  <img src="./top.png" width="65" height="60" alt="cloud icon">
 </p>
 
 <img src="./Tech-icon.svg" align="absmiddle" width="30" alt="Tech icon" />&nbsp;<big>Technology used :</big>
