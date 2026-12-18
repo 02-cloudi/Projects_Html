@@ -1,13 +1,15 @@
 
 <img src="./header1.svg" width="100%" alt="Banner">
 
-<br>
+<p align="center">
+  <img src="./top.png" width="170" height="100" alt="cloud icon">
+</p>
 
 <img src="./Tech-icon.svg" align="absmiddle" width="30" alt="Tech icon" />&nbsp;<big>Technology used :</big>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp;html
 
-<img src="./line.png" width="100%" height="100" alt="Tech icon" />
+<img src="./line.png" width="100%" height="80" alt="Line" />
 
 <img src="./Learning-icon.svg" align="absmiddle" width="30" alt="Tech icon" />&nbsp;<big>What did I Learn :</big>
 
@@ -21,9 +23,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Inline and Block Elements
 
-<br>
-<hr>
-<br>
+<img src="./line.png" width="100%" height="80" alt="Line" />
 
 <img src="./online.png" align="absmiddle" width="30" alt="Webpage icon" />&nbsp;<big>Live Webpage View :</big>
 
